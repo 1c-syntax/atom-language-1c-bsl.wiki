@@ -6,6 +6,4 @@
 * `cd autocomplete-plus`
 * `apm install`
 
-Далее, нужно открыть Atom, перейти в настройки пакета autocomplete-plus и поставить галочку напротив пункта "Enable extended unicode support"
-
 После выхода Atom 1.7 данный каталог необходимо будет удалить.
